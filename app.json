@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "baobabbuild",
+    "slug": "baobabbuild",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "main": "index.ts",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2E7D32"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "Baobab Build",
+      "shortName": "Baobab Build",
+      "lang": "en",
+      "scope": "/",
+      "themeColor": "#2E7D32",
+      "backgroundColor": "#F5F5F5",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": ".",
+      "crossorigin": "use-credentials"
+    }
+  }
+}
